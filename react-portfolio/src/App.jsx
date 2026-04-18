@@ -26,6 +26,7 @@ export default function App() {
         {/* REDES SOCIAIS */}
         <div style={styles.redes}>
           <a
+            style={styles.link}
             href="https://github.com/simaoh11-hash"
             target="_blank"
             rel="noreferrer"
@@ -33,13 +34,16 @@ export default function App() {
             GitHub
           </a>
           <a
-            href="https://www.linkedin.com/in/simao-henrique-7b7040257?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            style={styles.link}
+            href="https://www.linkedin.com/in/simao-henrique-7b7040257"
             target="_blank"
             rel="noreferrer"
           >
             LinkedIn
           </a>
-          <a href="mailto:simaoh11@gmail.com">Email</a>
+          <a style={styles.link} href="mailto:simaoh11@gmail.com">
+            Email
+          </a>
         </div>
       </header>
 
@@ -47,8 +51,11 @@ export default function App() {
       <section style={styles.section}>
         <h2>Sobre mim</h2>
         <p>
-          Sou estudante de Sistemas para Internet, interessado em
-          desenvolvimento web e criação de interfaces modernas.
+          Sou o Simão Henrique, formado em História e graduando em Sistemas para
+          Internet. Unindo o rigor da pesquisa acadêmica com a paixão técnica,
+          hoje atuo no desenvolvimento web com foco em interfaces modernas.
+          Busco oportunidades para aplicar meus conhecimentos e criar aplicações
+          que realmente façam diferença para o usuário.
         </p>
       </section>
 
@@ -84,9 +91,11 @@ export default function App() {
 
 const styles = {
   container: {
-    fontFamily: "Arial",
+    fontFamily: "Arial, sans-serif",
     padding: "20px",
-    background: "#f4f4f4",
+    background: "#0d1117",
+    color: "#e6edf3",
+    minHeight: "100vh",
   },
   header: {
     textAlign: "center",
@@ -97,7 +106,7 @@ const styles = {
     height: "120px",
     borderRadius: "50%",
     objectFit: "cover",
-    border: "3px solid #007BFF",
+    border: "3px solid #58a6ff",
     marginBottom: "10px",
   },
   redes: {
@@ -106,8 +115,14 @@ const styles = {
     justifyContent: "center",
     gap: "15px",
   },
+  link: {
+    color: "#58a6ff",
+    textDecoration: "none",
+    fontWeight: "bold",
+  },
   section: {
-    marginBottom: "30px",
+    maxWidth: "800px",
+    margin: "0 auto 30px auto",
   },
   grid: {
     display: "flex",
@@ -116,23 +131,26 @@ const styles = {
     justifyContent: "center",
   },
   card: {
-    background: "#fff",
+    background: "#161b22",
     padding: "15px",
     borderRadius: "10px",
     width: "250px",
-    boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+    boxShadow: "0 0 15px rgba(0,0,0,0.5)",
+    border: "1px solid #30363d",
   },
   button: {
     display: "inline-block",
     marginTop: "10px",
     padding: "8px 12px",
-    background: "#007BFF",
+    background: "#238636",
     color: "#fff",
     textDecoration: "none",
     borderRadius: "5px",
+    fontWeight: "bold",
   },
   footer: {
     textAlign: "center",
     marginTop: "40px",
+    color: "#8b949e",
   },
 };
